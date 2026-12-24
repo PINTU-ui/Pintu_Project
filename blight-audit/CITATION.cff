@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the papers and the Zenodo deposit."
+title: "Blight audit: leakage-free evaluation of a GAN-augmented, explainable potato and tomato blight classifier"
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given names]"
+license: MIT
+repository-code: "[GitHub URL to be added]"
+doi: "[Zenodo DOI to be added]"

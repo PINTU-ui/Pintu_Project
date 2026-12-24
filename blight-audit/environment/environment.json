@@ -1,0 +1,7 @@
+{
+ "env.cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz (4 logical cores)",
+ "env.ram_gb": 31.3,
+ "env.docker_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+ "env.kaggle_container": "kaggle_5fLtiPRkjDevkeJZeGNmV4iQnyJ3nGyJxgWsJjTI2uY-386025651-webtier",
+ "env.total_train_hours": 12.83
+}

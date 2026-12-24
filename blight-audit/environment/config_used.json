@@ -1,0 +1,29 @@
+{
+ "WORK": "/kaggle/working/blight_audit",
+ "TMP": "/kaggle/temp",
+ "DATA_ROOTS": [
+  "/kaggle/input/datasets/emmarex/plantdisease"
+ ],
+ "N_FOLDS": 5,
+ "VAL_SPLITS": 8,
+ "SEED": 42,
+ "PRETRAINED": true,
+ "BATCH": 32,
+ "BATCH_GAN": 64,
+ "NUM_WORKERS": 2,
+ "TARGET_PER_CLASS": 1200,
+ "N_CYCLEGAN": 500,
+ "N_SAGAN_PER_CLASS": 120,
+ "BOOTSTRAP": 1000,
+ "GATE_QUANTILE": 0.01,
+ "RUN_PLANTDOC": true,
+ "RUN_ZENODO": true,
+ "ZENODO_N_PER_CLASS": 500,
+ "ZENODO_LOCAL_DIR": "/kaggle/input/datasets/wrishavsett/zenodo-irish-potato-imagery-dataset/",
+ "FIELD_DIR": null,
+ "RUN_GEMINI": true,
+ "XAI_N_PER_CLASS": 40,
+ "ADVISORY_N_PER_CLASS": 5,
+ "GAN_METRIC_N": 500,
+ "QUICK": false
+}
